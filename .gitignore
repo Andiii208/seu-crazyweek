@@ -1,0 +1,13 @@
+# CVS session is stored outside the repository.
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+output/
+*.egg-info/
+dist/
+build/
+seu_cookies.json
+session.json
+auth.json
