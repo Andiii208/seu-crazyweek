@@ -1,5 +1,5 @@
-from seu_cvs_kit.exam_points import extract_exam_points, llm_points, render_exam_points, rule_points
-from seu_cvs_kit.models import Transcript, TranscriptSegment
+from seu_crazyweek.exam_points import extract_exam_points, llm_points, render_exam_points, rule_points
+from seu_crazyweek.models import Transcript, TranscriptSegment
 
 
 def transcript():

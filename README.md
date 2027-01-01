@@ -1,4 +1,4 @@
-# SEU CVS Study Kit
+# SEU CrazyWeek
 
 一个轻量的东南大学云课堂命令行工具：
 
@@ -65,7 +65,7 @@ LLM_MODEL=...
 直接运行交互式向导：
 
 ```bash
-seu-cvs
+seu-crazyweek
 ```
 
 向导会依次询问：
@@ -83,10 +83,10 @@ seu-cvs
 其他命令：
 
 ```bash
-seu-cvs auth
-seu-cvs courses --query 机器人
-seu-cvs lessons 159915
-seu-cvs run --tecl-id 159915 1690625 --allow-asr --asr stepfun
+seu-crazyweek auth
+seu-crazyweek courses --query 机器人
+seu-crazyweek lessons 159915
+seu-crazyweek run --tecl-id 159915 1690625 --allow-asr --asr stepfun
 ```
 
 `run` 的 `--allow-asr` 是显式同意调用付费 ASR；不加该参数时，只使用官方字幕。
@@ -119,7 +119,7 @@ output/
 
 ## 安全与隐私
 
-- CVS 会话保存在 `~/.config/seu-cvs-kit/session.json`，权限为 `0600`
+- CVS 会话保存在 `~/.config/seu-crazyweek/session.json`，权限为 `0600`
 - API Key 只从环境变量或本地 `.env` 读取
 - 视频直链不写日志、不进仓库
 - 音频默认转写后删除

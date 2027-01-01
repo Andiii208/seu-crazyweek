@@ -206,5 +206,5 @@ def ensure_session(settings: Settings, allow_login: bool = True) -> Dict[str, An
     if session.get("cookies") and probe_session(session.get("cookies", ""), session.get("jwt", "")):
         return session
     if not allow_login:
-        raise AuthError("CVS 登录态缺失或已过期，请先运行 seu-cvs auth。")
+        raise AuthError("CVS 登录态缺失或已过期，请先运行 seu-crazyweek auth。")
     return login_with_browser(settings)

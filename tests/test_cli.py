@@ -1,4 +1,4 @@
-from seu_cvs_kit.cli import build_parser
+from seu_crazyweek.cli import build_parser
 
 
 def test_parser_supports_wizard_and_commands():

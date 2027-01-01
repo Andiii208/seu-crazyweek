@@ -1,8 +1,8 @@
 from pathlib import Path
 
-from seu_cvs_kit.config import ProviderConfig, Settings
-from seu_cvs_kit.models import Lesson, Transcript, TranscriptSegment
-from seu_cvs_kit.pipeline import process_lesson
+from seu_crazyweek.config import ProviderConfig, Settings
+from seu_crazyweek.models import Lesson, Transcript, TranscriptSegment
+from seu_crazyweek.pipeline import process_lesson
 
 
 class FakeClient:

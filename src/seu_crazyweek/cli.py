@@ -152,7 +152,7 @@ def _load_transcript(path: Path) -> Transcript:
 
 
 def wizard(settings: Settings) -> int:
-    console.print("[bold green]SEU CVS Study Kit[/bold green] · 官方字幕 / 云 ASR / 期末考点")
+    console.print("[bold green]SEU CrazyWeek[/bold green] · 官方字幕 / 云 ASR / 期末考点")
     client = _client(settings)
     terms = client.terms()
     term_options = ["当前学期（不过滤）", "全部学期（不过滤）"] + [_term_label(term) for term in terms]
@@ -278,7 +278,7 @@ def command_run(
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(prog="seu-cvs", description="SEU CVS subtitles, cloud ASR, and exam points")
+    parser = argparse.ArgumentParser(prog="seu-crazyweek", description="SEU CVS subtitles, cloud ASR, and exam points")
     subparsers = parser.add_subparsers(dest="command")
     auth_parser = subparsers.add_parser("auth", help="登录 CVS")
     auth_parser.add_argument("--browser", default="auto")

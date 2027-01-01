@@ -3,9 +3,9 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "seu-cvs-study-kit"
+name = "seu-crazyweek"
 version = "0.1.0"
-description = "SEU CVS official subtitles, cloud ASR fallback, and evidence-bound exam point extraction"
+description = "SEU final-week rescue toolkit for official subtitles, cloud ASR, and exam points"
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
@@ -17,7 +17,7 @@ dependencies = [
 ]
 
 [project.scripts]
-seu-cvs = "seu_cvs_kit.cli:main"
+seu-crazyweek = "seu_crazyweek.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

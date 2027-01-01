@@ -2,8 +2,8 @@ from typing import Any
 
 import pytest
 
-from seu_cvs_kit.client import CVSClient, parse_subtitle_rows
-from seu_cvs_kit.errors import ApiError, AuthError
+from seu_crazyweek.client import CVSClient, parse_subtitle_rows
+from seu_crazyweek.errors import ApiError, AuthError
 
 
 class FakeResponse:

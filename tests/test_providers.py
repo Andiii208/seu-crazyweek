@@ -1,9 +1,9 @@
 import base64
 from pathlib import Path
 
-from seu_cvs_kit.config import ProviderConfig
-from seu_cvs_kit.providers.mimo import MiMoProvider
-from seu_cvs_kit.providers.stepfun import StepFunProvider
+from seu_crazyweek.config import ProviderConfig
+from seu_crazyweek.providers.mimo import MiMoProvider
+from seu_crazyweek.providers.stepfun import StepFunProvider
 
 
 class FakeResponse:
@@ -41,7 +41,7 @@ def test_stepfun_sse_payload_and_result(tmp_path: Path, monkeypatch):
             ]
         )
 
-    monkeypatch.setattr("seu_cvs_kit.providers.stepfun.requests.post", fake_post)
+    monkeypatch.setattr("seu_crazyweek.providers.stepfun.requests.post", fake_post)
     provider = StepFunProvider(ProviderConfig("key", "https://api.stepfun.ai", "stepaudio-3-asr-max"))
     result = provider.transcribe(audio, hotwords=["机器人"])
     assert result.text == "StepFun 转写文本"
@@ -59,7 +59,7 @@ def test_mimo_chat_payload_and_result(tmp_path: Path, monkeypatch):
         captured.update({"url": url, "headers": headers, "json": json})
         return FakeResponse([])
 
-    monkeypatch.setattr("seu_cvs_kit.providers.mimo.requests.post", fake_post)
+    monkeypatch.setattr("seu_crazyweek.providers.mimo.requests.post", fake_post)
     provider = MiMoProvider(ProviderConfig("key", "https://api.xiaomimimo.com/v1", "mimo-v2.5-asr"))
     result = provider.transcribe(audio)
     assert result.text == "MiMo 转写文本"

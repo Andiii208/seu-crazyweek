@@ -1,7 +1,7 @@
 # 数据流与用户确认点
 
 ```text
-用户启动 seu-cvs
+用户启动 seu-crazyweek
   ↓
 检查 CVS 登录态、ffmpeg、ASR Key
   ↓

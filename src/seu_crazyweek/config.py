@@ -60,7 +60,7 @@ class Settings:
             llm_base_url=_env("LLM_BASE_URL", "https://api.stepfun.ai/v1").rstrip("/"),
             llm_model=_env("LLM_MODEL"),
             session_path=Path(
-                os.environ.get("SEU_CVS_SESSION", str(home / ".config" / "seu-cvs-kit" / "session.json"))
+                os.environ.get("SEU_CRAZYWEEK_SESSION", str(home / ".config" / "seu-crazyweek" / "session.json"))
             ),
-            output_dir=Path(os.environ.get("SEU_CVS_OUTPUT", "output")).expanduser(),
+            output_dir=Path(os.environ.get("SEU_CRAZYWEEK_OUTPUT", "output")).expanduser(),
         )
